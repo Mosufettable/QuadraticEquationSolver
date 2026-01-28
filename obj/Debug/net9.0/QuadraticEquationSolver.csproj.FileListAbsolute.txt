@@ -1,0 +1,14 @@
+C:\Users\gongh\OneDrive\바탕 화면\Repo\[Commited]\QuadraticEquationSolver\bin\Debug\net9.0\QuadraticEquationSolver.exe
+C:\Users\gongh\OneDrive\바탕 화면\Repo\[Commited]\QuadraticEquationSolver\bin\Debug\net9.0\QuadraticEquationSolver.deps.json
+C:\Users\gongh\OneDrive\바탕 화면\Repo\[Commited]\QuadraticEquationSolver\bin\Debug\net9.0\QuadraticEquationSolver.runtimeconfig.json
+C:\Users\gongh\OneDrive\바탕 화면\Repo\[Commited]\QuadraticEquationSolver\bin\Debug\net9.0\QuadraticEquationSolver.dll
+C:\Users\gongh\OneDrive\바탕 화면\Repo\[Commited]\QuadraticEquationSolver\bin\Debug\net9.0\QuadraticEquationSolver.pdb
+C:\Users\gongh\OneDrive\바탕 화면\Repo\[Commited]\QuadraticEquationSolver\obj\Debug\net9.0\QuadraticEquationSolver.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gongh\OneDrive\바탕 화면\Repo\[Commited]\QuadraticEquationSolver\obj\Debug\net9.0\QuadraticEquationSolver.AssemblyInfoInputs.cache
+C:\Users\gongh\OneDrive\바탕 화면\Repo\[Commited]\QuadraticEquationSolver\obj\Debug\net9.0\QuadraticEquationSolver.AssemblyInfo.cs
+C:\Users\gongh\OneDrive\바탕 화면\Repo\[Commited]\QuadraticEquationSolver\obj\Debug\net9.0\QuadraticEquationSolver.csproj.CoreCompileInputs.cache
+C:\Users\gongh\OneDrive\바탕 화면\Repo\[Commited]\QuadraticEquationSolver\obj\Debug\net9.0\QuadraticEquationSolver.dll
+C:\Users\gongh\OneDrive\바탕 화면\Repo\[Commited]\QuadraticEquationSolver\obj\Debug\net9.0\refint\QuadraticEquationSolver.dll
+C:\Users\gongh\OneDrive\바탕 화면\Repo\[Commited]\QuadraticEquationSolver\obj\Debug\net9.0\QuadraticEquationSolver.pdb
+C:\Users\gongh\OneDrive\바탕 화면\Repo\[Commited]\QuadraticEquationSolver\obj\Debug\net9.0\QuadraticEquationSolver.genruntimeconfig.cache
+C:\Users\gongh\OneDrive\바탕 화면\Repo\[Commited]\QuadraticEquationSolver\obj\Debug\net9.0\ref\QuadraticEquationSolver.dll
