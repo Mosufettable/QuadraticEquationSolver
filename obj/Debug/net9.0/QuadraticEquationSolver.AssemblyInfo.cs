@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("QuadraticEquationSolver")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1b42396273c50e640b07b75841aaf8c3512ad9f1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+10e1d8c2de4167c34ebe7e6890618ae811a80edc")]
 [assembly: System.Reflection.AssemblyProductAttribute("QuadraticEquationSolver")]
 [assembly: System.Reflection.AssemblyTitleAttribute("QuadraticEquationSolver")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
